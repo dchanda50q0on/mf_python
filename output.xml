@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1.1 (Python 3.12.5 on win32)" generated="2025-07-02T04:43:59.087539" rpa="false" schemaversion="5">
+<suite id="s1" name="Windows" source="c:\Users\debajyoti.chanda\mf_python\Robot-Framework-Mainframe-3270-Library\tests\windows.robot">
+<test id="s1-t1" name="Open Notepad" line="12">
+<kw name="Start Process" owner="Process">
+<msg time="2025-07-02T04:44:01.247578" level="INFO">Starting process:
+notepad.exe</msg>
+<arg>notepad.exe</arg>
+<doc>Starts a new process on background.</doc>
+<status status="PASS" start="2025-07-02T04:44:01.247578" elapsed="0.586143"/>
+</kw>
+<kw name="Type Text" owner="RPA.Desktop">
+<arg>Hello, this is a test in Notepad!</arg>
+<doc>Type text one letter at a time.</doc>
+<status status="PASS" start="2025-07-02T04:44:01.835721" elapsed="0.050792"/>
+</kw>
+<kw name="Press Keys" owner="RPA.Desktop">
+<msg time="2025-07-02T04:44:01.907012" level="FAIL">ValueError: Invalid key: ctrl+s</msg>
+<arg>ctrl+s</arg>
+<doc>Press multiple keys down simultaneously.</doc>
+<status status="FAIL" start="2025-07-02T04:44:01.905888" elapsed="0.004641">ValueError: Invalid key: ctrl+s</status>
+</kw>
+<kw name="Type Text" owner="RPA.Desktop">
+<arg>xpath=//Window[@Name='Save As']/TextBox</arg>
+<arg>C:\\Users\\Public\\Documents\\test_notepad.txt</arg>
+<doc>Type text one letter at a time.</doc>
+<status status="NOT RUN" start="2025-07-02T04:44:01.920012" elapsed="0.000000"/>
+</kw>
+<kw name="Press Keys" owner="RPA.Desktop">
+<arg>xpath=//Window[@Name='Save As']</arg>
+<arg>enter</arg>
+<doc>Press multiple keys down simultaneously.</doc>
+<status status="NOT RUN" start="2025-07-02T04:44:01.920012" elapsed="0.000511"/>
+</kw>
+<kw name="Get Text" owner="RPA.Windows">
+<var>${window_text}</var>
+<arg>xpath=//Window[@Name='Untitled - Notepad']</arg>
+<tag>action</tag>
+<doc>Get text from Control element defined by the locator.</doc>
+<status status="NOT RUN" start="2025-07-02T04:44:01.921495" elapsed="0.000856"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${window_text}</arg>
+<arg>test_notepad.txt</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="NOT RUN" start="2025-07-02T04:44:01.924369" elapsed="0.000000"/>
+</kw>
+<kw name="Press Keys" owner="RPA.Desktop">
+<arg>xpath=//Window[@Name='Untitled - Notepad']</arg>
+<arg>ctrl+w</arg>
+<doc>Press multiple keys down simultaneously.</doc>
+<status status="NOT RUN" start="2025-07-02T04:44:01.925366" elapsed="0.000000"/>
+</kw>
+<kw name="Close All Applications" owner="RPA.Desktop" type="TEARDOWN">
+<doc>Close all opened applications.</doc>
+<status status="PASS" start="2025-07-02T04:44:01.926369" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-07-02T04:44:01.246578" elapsed="0.680789">ValueError: Invalid key: ctrl+s</status>
+</test>
+<status status="FAIL" start="2025-07-02T04:43:59.099062" elapsed="2.833823"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Windows">Windows</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

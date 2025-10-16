@@ -1,0 +1,4 @@
+Program Name	Test Condition	TestCase ID	TestCase Description	Test Steps	Input Fields	Expected Result
+AP00MG.AP00M1	Initial Screen Load	TC01	Verify initial screen load	1. Access the AP00MG.AP00M1 screen	N/A	1. Screen displays with Herc Main Menu, Native CICS, LOGOFF options and message "Place cursor beside desired system and press enter"
+AP00MG.AP00M1	Main Menu Navigation	TC02	Navigate to Hercule Main Menu	1. Place cursor beside Herc Main Menu	TR00IND = 'X'	1. Cursor placed beside Herc Main Menu
+				2. Press Enter		2. Navigates to Herc Main Menu screen

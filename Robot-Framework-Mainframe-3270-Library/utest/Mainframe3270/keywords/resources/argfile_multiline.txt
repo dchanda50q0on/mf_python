@@ -1,0 +1,3 @@
+-charset bracket
+-accepthostname localhost
+-port 3270
